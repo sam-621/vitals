@@ -1,0 +1,39 @@
+_docs
+
+# ===== Go =====
+
+# Compiled binaries
+bin/
+/apps/api/api
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Tests and coverage
+*.test
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
+# Local Go workspace
+go.work
+go.work.sum
+
+# Hot reload (air)
+tmp/
+
+# Debug (VS Code)
+__debug_bin*
+
+# ===== General =====
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
